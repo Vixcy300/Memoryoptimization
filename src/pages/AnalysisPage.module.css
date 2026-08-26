@@ -1,0 +1,96 @@
+.container {
+  padding: 2rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+.header h2 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+.header p { color: var(--text-secondary); }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.statCard {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.statLabel {
+  font-size: 0.75rem; text-transform: uppercase; color: var(--text-secondary);
+  font-weight: 600; letter-spacing: 0.05em;
+}
+.statValue { font-size: 2rem; font-weight: 700; font-family: var(--font-mono); }
+.statValue.hit { color: var(--success); }
+.statValue.miss { color: var(--danger); }
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 0.9rem; color: var(--text-primary); margin-bottom: 1rem;
+  padding-bottom: 0.5rem; border-bottom: 1px solid var(--border-color);
+  display: flex; align-items: center; gap: 0.5rem;
+}
+
+.chartCard { padding: 1.5rem; }
+
+.emptyState {
+  height: 200px; display: flex; align-items: center; justify-content: center;
+  color: var(--success); font-weight: 600;
+}
+
+.legendGrid {
+  display: flex; gap: 1.5rem; margin-top: 0.75rem;
+  font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-secondary);
+}
+
+/* AMAT Calculator */
+.amatCard { padding: 1.5rem; display: flex; flex-direction: column; }
+.amatInputs { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+.amatField { flex: 1; }
+.amatFormula {
+  background: var(--bg-base); border: 1px solid var(--border-color);
+  border-radius: var(--radius-md); padding: 1rem;
+  font-family: var(--font-mono); font-size: 0.9rem;
+}
+.amatFormulaText { color: var(--text-secondary); margin-bottom: 0.5rem; }
+.amatResult { font-size: 1.3rem; color: var(--text-primary); }
+
+/* Insights */
+.insightsSection { margin-bottom: 2rem; }
+.insightsList { display: flex; flex-direction: column; gap: 1rem; }
+.insightAlert {
+  padding: 1.25rem; border-radius: var(--radius-md);
+  border-left: 4px solid; background: var(--bg-surface);
+}
+.insightAlert.info { border-color: #0070f3; }
+.insightAlert.warning { border-color: #f5a623; }
+.insightAlert.danger { border-color: #ff0080; }
+.insightAlert.success { border-color: #51cf66; }
+.alertHeader {
+  display: flex; align-items: center; gap: 0.75rem;
+  margin-bottom: 0.5rem; font-size: 1rem;
+}
+.insightAlert.info .alertHeader { color: #0070f3; }
+.insightAlert.warning .alertHeader { color: #f5a623; }
+.insightAlert.danger .alertHeader { color: #ff0080; }
+.insightAlert.success .alertHeader { color: #51cf66; }
+.alertBody {
+  color: var(--text-secondary); line-height: 1.6;
+  white-space: pre-line; font-size: 0.9rem;
+}
